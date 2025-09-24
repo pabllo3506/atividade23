@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cadastro de Usuários</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <nav>
+    <a href="form.html" class="brand">
+      <div class="logo">CS</div>
+      <h1>Cadastro Simples</h1>
+    </a>
+    <div class="nav-actions">
+      <a href="listar.php" class="btn btn--secondary">Ver Usuários</a>
+    </div>
+  </nav>
+</header>
+
+<section class="section">
+  <div class="card card--accent fade-in">
+    <h3>Cadastrar Usuário</h3>
+    <form class="form" method="POST" action="salvar.php">
+      <div class="form-group">
+        <label class="label">Nome</label>
+        <input type="text" name="nome" class="input" required>
+      </div>
+      <div class="form-group">
+        <label class="label">Email</label>
+        <input type="email" name="email" class="input" required>
+      </div>
+      <button type="submit" class="btn btn--primary">Cadastrar</button>
+    </form>
+  </div>
+</section>
+
+<footer>
+  <p>&copy; 2025 - Sistema de Cadastro Simples</p>
+</footer>
+
+</body>
+</html>

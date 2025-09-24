@@ -1,0 +1,63 @@
+/* ===== Reset Básico ===== */
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: "Poppins", Arial, sans-serif; background: #eef2f7; color: #1e1e2f; line-height: 1.6; }
+
+/* ===== Navbar ===== */
+header {
+  background: linear-gradient(135deg, #1e3c72, #2a5298);
+  padding: 1rem 5%;
+  color: #fff;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  box-shadow: 0 3px 12px rgba(0,0,0,0.15);
+}
+header nav { display: flex; align-items: center; justify-content: space-between; }
+header nav .brand { display: flex; align-items: center; gap: 10px; text-decoration: none; color: #fff; }
+header nav .brand .logo { font-weight: 700; font-size: 1.5rem; background: #ff7e5f; color: #fff; padding: 0.3rem 0.6rem; border-radius: 5px; }
+header nav .nav-actions a {
+  text-decoration: none;
+  background: #ff7e5f;
+  color: #fff;
+  padding: 0.5rem 1rem;
+  border-radius: 5px;
+  transition: 0.3s ease;
+  font-weight: 600;
+}
+header nav .nav-actions a:hover { background: #ff5a36; transform: scale(1.05); }
+
+/* ===== Section / Card ===== */
+.section { padding: 4rem 10%; }
+.card { background: #fff; border-radius: 15px; padding: 2rem; box-shadow: 0 6px 18px rgba(0,0,0,0.1); transition: transform 0.3s ease, box-shadow 0.3s ease; }
+.card:hover { transform: translateY(-8px); box-shadow: 0 12px 24px rgba(0,0,0,0.15); }
+.card h3 { font-size: 1.8rem; margin-bottom: 1.5rem; color: #1e3c72; }
+.form-group { margin-bottom: 1rem; }
+.label { display: block; font-weight: 600; margin-bottom: 0.5rem; color: #333; }
+.input { width: 100%; padding: 0.7rem; border: 1px solid #ccc; border-radius: 5px; transition: border 0.3s ease; }
+.input:focus { border-color: #2a5298; outline: none; }
+
+/* ===== Botões ===== */
+.btn { cursor: pointer; border: none; border-radius: 5px; padding: 0.6rem 1.2rem; transition: 0.3s ease; font-weight: 600; }
+.btn--primary { background: #1e3c72; color: #fff; }
+.btn--primary:hover { background: #2a5298; transform: scale(1.05); }
+.btn--secondary { background: #ff7e5f; color: #fff; }
+.btn--secondary:hover { background: #ff5a36; transform: scale(1.05); }
+
+/* ===== Tabela ===== */
+.table { width: 100%; border-collapse: collapse; margin-top: 1rem; }
+.table th, .table td { padding: 0.8rem; text-align: left; border-bottom: 1px solid #ddd; }
+.table th { background: #2a5298; color: #fff; }
+.table tr:hover { background: #f0f4f8; }
+
+/* ===== Alertas ===== */
+.alert { padding: 0.8rem 1rem; border-radius: 5px; margin-bottom: 1rem; font-weight: 600; }
+.alert--success { background: #d1fae5; color: #065f46; }
+.alert--error { background: #fee2e2; color: #b91c1c; }
+
+/* ===== Rodapé ===== */
+footer { background: #1e3c72; color: #fff; text-align: center; padding: 1.5rem; margin-top: 3rem; font-size: 0.9rem; }
+
+/* ===== Responsividade ===== */
+@media (max-width: 768px) {
+  .section { padding: 2rem 5%; }
+}
